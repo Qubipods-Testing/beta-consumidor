@@ -1,0 +1,4 @@
+{
+  "traditionalHours": 2,
+  "basis": "Serie A tiene 4 tareas: configurar/verificar package.json (0.25h), escribir una prueba node:test (0.5h), implementar despedirFormal como template string puro sin tocar despedir existente (0.25h), y estabilizar hasta dejar npm test en verde (1h), para un equipo tradicional sin asistencia de IA."
+}
