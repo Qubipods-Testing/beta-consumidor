@@ -1,0 +1,4 @@
+{
+  "traditionalHours": 2,
+  "basis": "Serie A tiene 4 tareas: configurar package.json (0.25h), escribir una prueba node:test (0.5h), implementar despedidaBreve como template string puro (0.25h), y estabilizar hasta dejar npm test en verde (1h), para un equipo tradicional sin asistencia de IA."
+}
