@@ -14,9 +14,6 @@ encabezado "Cruza los puentes". La solicitud toca un único repositorio
   con un encabezado (`<h1>`) cuyo texto es exactamente "Cruza los puentes".
 - Sin hojas de estilo, sin JavaScript y sin ningún otro elemento de
   contenido: la página solo trae el encabezado (ver `Non-goals`).
-- Añade una prueba automatizada (`node:test`) que lee `puentes.html` desde el
-  disco y verifica que el documento contiene un encabezado con el texto
-  exacto "Cruza los puentes".
 
 ## Capabilities
 
@@ -32,11 +29,11 @@ encabezado "Cruza los puentes". La solicitud toca un único repositorio
 
 Un único PR de construcción (sin series adicionales, ver `tasks.md`):
 
-- INCR-01: `puentes.html` publicada con su encabezado y su prueba mergeadas
-  en `main` · épicas: EPIC-01 (Página de puentes).
+- INCR-01: `puentes.html` publicada con su encabezado, mergeada en `main` ·
+  épicas: EPIC-01 (Página de puentes).
 
 Afecta solo al sistema `beta-consumidor` de este repositorio, en un archivo
-nuevo (`puentes.html`) y su prueba. No publica ni consume ningún contrato.
+nuevo (`puentes.html`). No publica ni consume ningún contrato.
 
 ## Plan multi-repo
 

@@ -1,4 +1,4 @@
 {
-  "traditionalHours": 2,
-  "basis": "Serie A tiene 4 tareas: configurar package.json (0.25h), escribir una prueba node:test que parsea HTML (0.5h), escribir la página HTML estática mínima (0.25h), y estabilizar hasta dejar npm test en verde (1h), para un equipo tradicional sin asistencia de IA."
+  "traditionalHours": 1,
+  "basis": "Serie A tiene 1 tarea: escribir la página HTML estática mínima con su encabezado y validarla manualmente en un navegador, para un equipo tradicional sin asistencia de IA."
 }

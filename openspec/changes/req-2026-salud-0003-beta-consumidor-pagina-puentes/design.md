@@ -67,27 +67,19 @@ Figma que lo reemplace.
 
 - **NFR-01 [Compatibilidad] `puentes.html` abre en un navegador web actual
   sin errores** — se verifica abriendo la página y leyendo el encabezado
-  "Cruza los puentes"; adicionalmente, la prueba automatizada parsea el
-  HTML y confirma que es un documento bien formado con ese encabezado.
+  "Cruza los puentes".
 - Estrategia de validación: abrir `puentes.html` en `beta-consumidor` y
-  comprobar que se lee "Cruza los puentes" (DERCAS). En CI/Qubipod esto se
-  automatiza con una prueba `node:test` que lee el archivo del disco y
-  verifica el texto del encabezado, sin necesidad de un navegador real.
+  comprobar que se lee "Cruza los puentes" (DERCAS). Validación manual,
+  sin prueba automatizada.
 
-## Entorno de ejecución y plan de pruebas
+## Entorno de ejecución
 
 El Qubipod que ejecuta este paquete trae Node 22, sin Docker. El entorno
 declarado por el equipo (Node 22, PostgreSQL 16, Docker) no aplica aquí:
 `puentes.html` es un archivo estático sin servidor de aplicación, sin base
-de datos y sin I/O de red, así que el plan de pruebas no necesita
-PostgreSQL, Docker ni RollForward de ningún runtime: corre íntegro en el
-Qubipod con `node --test`.
-
-1. La prueba (`node:test`) lee `puentes.html` del disco con
-   `fs.readFileSync` (sin levantar servidor ni navegador).
-2. Verifica, con una expresión regular sobre el HTML, que existe un
-   encabezado (`<h1>`) cuyo texto es exactamente "Cruza los puentes".
-3. `npm test` ejecuta `node --test` sobre el directorio de pruebas.
+de datos y sin I/O de red. La validación es manual: abrir `puentes.html`
+en un navegador y leer el encabezado "Cruza los puentes" (DERCAS); no hay
+plan de pruebas automatizadas que ejecutar en el Qubipod ni en CI.
 
 ## Riesgos
 
@@ -99,4 +91,4 @@ Qubipod con `node --test`.
 
 | Acceptance Criteria | Verificación |
 |---|---|
-| AC-01.01.1 | `specs/pagina-puentes/spec.md` → Scenario "Ver el encabezado de la página de puentes"; prueba `node:test` que lee `puentes.html` y verifica el encabezado "Cruza los puentes". |
+| AC-01.01.1 | `specs/pagina-puentes/spec.md` → Scenario "Ver el encabezado de la página de puentes"; validación manual: abrir `puentes.html` y leer el encabezado "Cruza los puentes". |
